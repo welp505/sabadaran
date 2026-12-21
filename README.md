@@ -48,3 +48,8 @@ Repository ini sudah dilengkapi workflow `.github/workflows/deploy.yml` dan konf
    - `VITE_SUPABASE_ANON_KEY`
 3. Buka **Settings → Pages → Build and deployment → Source**, pilih **GitHub Actions**.
 4. Setiap push ke `main`, GitHub Actions otomatis menjalankan `npm run build` dan menerbitkan web ke `https://<username>.github.io/<nama-repo>/`.
+
+
+demo akun :
+admin@sabadaran.id
+sabadaran2026
